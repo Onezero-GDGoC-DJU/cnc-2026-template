@@ -33,4 +33,8 @@ GDGoC 대전대학교 Collect & Create(C&C) 2026 오픈세션 실습 저장소�
 └── .env.example               # 2차 실습에서 쓰는 설정 예시
 ```
 
+## 라이선스
+
+[LICENSE](LICENSE)(MIT)는 템플릿 코드에 적용돼요. 내가 쓴 소개·프로젝트 내용의 권리는 나에게 있고, 원하면 LICENSE의 이름을 내 이름으로 바꿔도 돼요.
+
 템플릿 색 일부는 Hallmark 테마를 참고했습니다. 자세한 내용은 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)를 보세요.
