@@ -1,6 +1,6 @@
 ---
 name: deploy-pages
-description: "페이지 배포해줘", "사이트 올려줘"처럼 docs 폴더의 포트폴리오를 GitHub Pages에 올리거나 고친 내용을 다시 반영할 때 사용.
+description: 1차 실습에서 "커밋, 푸시해줘", "페이지 배포해줘", "사이트 올려줘"처럼 docs 폴더의 포트폴리오를 GitHub Pages에 올리거나 고친 내용을 다시 반영할 때 사용. 2차 실습(수집기·Discord·Actions 파일)의 커밋에는 쓰지 않는다.
 ---
 
 # GitHub Pages 배포
